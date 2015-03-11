@@ -1,0 +1,1 @@
+Required documentation for Rails project at University of Helsinki.
